@@ -1,0 +1,20 @@
+# Python environment
+**/.venv/
+
+# Python cache
+**/__pycache__/
+**/.pytest_cache/
+*.pyc
+
+# Secret files
+**/.env
+
+# Large datasets
+**/datasets/UrbanSound8K/
+**/data_raw/
+**/data/raw/
+
+# Other
+.DS_Store
+# Ignore downloaded datasets
+gunshot-classifier/datasets/
