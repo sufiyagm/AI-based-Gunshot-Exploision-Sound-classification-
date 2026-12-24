@@ -1,0 +1,167 @@
+{
+  "dataset": "ESC-50 (5-class baseline subset)",
+  "modelFile": "models/esc50_random_forest.joblib",
+  "totalClips": 200,
+  "trainClips": 160,
+  "testClips": 40,
+  "accuracy": 0.925,
+  "macroAvg": {
+    "label": "macro avg",
+    "precision": 0.9377777777777776,
+    "recall": 0.925,
+    "f1Score": 0.9241083099906628,
+    "support": 40.0
+  },
+  "weightedAvg": {
+    "label": "weighted avg",
+    "precision": 0.9377777777777776,
+    "recall": 0.925,
+    "f1Score": 0.9241083099906628,
+    "support": 40.0
+  },
+  "classificationReport": [
+    {
+      "label": "chirping_birds",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1Score": 1.0,
+      "support": 8.0
+    },
+    {
+      "label": "dog",
+      "precision": 1.0,
+      "recall": 0.875,
+      "f1Score": 0.9333333333333333,
+      "support": 8.0
+    },
+    {
+      "label": "engine",
+      "precision": 1.0,
+      "recall": 0.75,
+      "f1Score": 0.8571428571428571,
+      "support": 8.0
+    },
+    {
+      "label": "rain",
+      "precision": 0.8,
+      "recall": 1.0,
+      "f1Score": 0.8888888888888888,
+      "support": 8.0
+    },
+    {
+      "label": "siren",
+      "precision": 0.8888888888888888,
+      "recall": 1.0,
+      "f1Score": 0.9411764705882353,
+      "support": 8.0
+    }
+  ],
+  "confusionMatrix": {
+    "labels": [
+      "chirping_birds",
+      "dog",
+      "engine",
+      "rain",
+      "siren"
+    ],
+    "rows": [
+      {
+        "actual": "chirping_birds",
+        "counts": [
+          8,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "actual": "dog",
+        "counts": [
+          0,
+          7,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "actual": "engine",
+        "counts": [
+          0,
+          0,
+          6,
+          2,
+          0
+        ]
+      },
+      {
+        "actual": "rain",
+        "counts": [
+          0,
+          0,
+          0,
+          8,
+          0
+        ]
+      },
+      {
+        "actual": "siren",
+        "counts": [
+          0,
+          0,
+          0,
+          0,
+          8
+        ]
+      }
+    ]
+  },
+  "featureSummary": [
+    {
+      "category": "chirping_birds",
+      "count": 40,
+      "trainCount": 32,
+      "testCount": 8,
+      "centroidMeanHz": 3359.6,
+      "zcrMean": 0.2561,
+      "rmsMean": 0.0345
+    },
+    {
+      "category": "dog",
+      "count": 40,
+      "trainCount": 32,
+      "testCount": 8,
+      "centroidMeanHz": 1301.9,
+      "zcrMean": 0.0701,
+      "rmsMean": 0.0645
+    },
+    {
+      "category": "engine",
+      "count": 40,
+      "trainCount": 32,
+      "testCount": 8,
+      "centroidMeanHz": 1904.7,
+      "zcrMean": 0.0744,
+      "rmsMean": 0.1258
+    },
+    {
+      "category": "rain",
+      "count": 40,
+      "trainCount": 32,
+      "testCount": 8,
+      "centroidMeanHz": 3536.6,
+      "zcrMean": 0.237,
+      "rmsMean": 0.085
+    },
+    {
+      "category": "siren",
+      "count": 40,
+      "trainCount": 32,
+      "testCount": 8,
+      "centroidMeanHz": 1549.5,
+      "zcrMean": 0.0905,
+      "rmsMean": 0.2357
+    }
+  ]
+}

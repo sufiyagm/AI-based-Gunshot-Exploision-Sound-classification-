@@ -1,0 +1,10 @@
+{
+  "name": "Real-Time AI-Based Acoustic Threat Detection",
+  "description": "Real-time acoustic threat detection and sound classification prototype migrated from Python/Streamlit to Node.js and React. Classifies audio into gunshot, explosion, vehicle, and ambient with live microphone monitoring, audio recording, file upload analysis, and alert logging.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
